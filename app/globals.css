@@ -132,28 +132,3 @@
 .measurement-section select,.measurement-section input{width:100%;min-width:0}
 .measurement-hint{margin:10px 0 0;line-height:1.5}
 @media(max-width:640px){.measurement-grid{grid-template-columns:1fr}.measurement-section-head{align-items:flex-start;flex-direction:column;gap:4px}}
-
-
-/* BOOM POS · Ventas escritorio: checkout de una sola pantalla */
-@media (min-width: 681px){
-  .main-area:has(.content-sales){height:100dvh;min-height:0;display:flex;flex-direction:column;overflow:hidden}
-  .main-area:has(.content-sales)>.topbar{flex:0 0 76px}
-  .content.content-sales{flex:1 1 auto;min-height:0;height:calc(100dvh - 76px);max-width:none;width:100%;box-sizing:border-box;padding:12px 16px 14px;overflow:hidden;display:flex;flex-direction:column}
-  .content-sales>.page-heading,.content-sales>.metric-grid{display:none!important}
-  .content-sales>.notice{flex:0 0 auto;margin-bottom:8px}
-  .content-sales>.boom-sales-integrated{flex:1 1 auto;min-height:0}
-}
-@media (max-height:760px) and (min-width:681px){
-  .content.content-sales{padding-top:8px;padding-bottom:8px}
-  .boom-sales-integrated{gap:8px}
-  .bsi-panel{padding:12px}
-  .bsi-product{min-height:118px}
-  .bsi-cart-line{padding:8px 0}
-  .bsi-total{padding:10px 13px;margin:8px 0}
-  .bsi-checkout{min-height:48px!important;margin:8px 0 5px}
-}
-@media (max-width:680px){
-  .main-area:has(.content-sales){height:auto;min-height:100dvh;overflow:visible;display:block}
-  .content.content-sales{height:auto;min-height:0;overflow:visible;padding:12px 10px}
-  .content-sales>.page-heading,.content-sales>.metric-grid{display:none!important}
-}
